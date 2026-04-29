@@ -69,7 +69,8 @@ body {
   left: 0;
   background: black;
   z-index: 9999;
-  opacity: 0;
+  opacity: 1;
+  animation: zoom-in 5s ease-in-out forwards;
 }
 
 @keyframes zoom-in {
