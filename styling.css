@@ -1,0 +1,85 @@
+body {
+  background-color: white;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background: transparent;
+}
+
+.img-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.img-wrap{
+  position: relative;
+}
+
+.img-card {
+  width: 120px;
+  height: 360px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  filter: grayscale(100%) brightness(85%);
+  transition: width 0.3s ease, filter 0.3s ease;
+}
+
+.img-card:hover {
+  width: 200px;
+  filter: none;
+}
+
+.img1-card { background-image: url('assets/aset1.jpeg'); }
+.img2-card { background-image: url('assets/aset2.jpeg'); }
+.img3-card { background-image: url('assets/aset4.jpeg'); }
+.img4-card { background-image: url('assets/aset5.jpeg'); }
+.img5-card { background-image: url('assets/aset6.jpeg'); }
+.img6-card { background-image: url('assets/aset7.jpeg'); }
+.img7-card { background-image: url('assets/aset8.jpeg'); }
+
+.img-desc{
+  position: absolute;
+  width: auto;
+  max-width: 0%;
+  white-space: nowrap;
+  overflow: hidden;
+  justify-self: center;
+  color: black;
+  font-weight: bolder;
+
+  transition: max-width 0.3s linear;
+}
+
+.img-wrap:hover .img-desc{
+  max-width: 100%;
+  transition-delay: 0.5s;
+}
+
+.zoom-in-box{
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background: black;
+  z-index: 9999;
+  opacity: 1;
+  animation: zoom-in 5s ease-in-out forwards;
+}
+
+@keyframes zoom-in {
+  0% {
+    scale: 100%; 
+    opacity: 1;
+  }
+  100% {
+    scale: 500%;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
